@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+GIT_COMMANDS.md
+.claude/settings.local.json

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chromaphonic</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#127912;</text></svg>" />
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <header class="brand">Chromaphonic</header>
+    <div id="idle-hint" class="idle-hint">
+      <p>Drop an audio file anywhere &mdash;<br />or pick a source below.</p>
+    </div>
+    <div id="status" class="status"></div>
+    <main class="controls">
+      <div class="group">
+        <button id="btn-file" class="btn">Open file</button>
+        <button id="btn-mic" class="btn">Use mic</button>
+        <input id="file-input" type="file" accept="audio/*" hidden />
+      </div>
+      <button id="btn-play" class="btn btn-play" disabled>Play</button>
+      <div class="group" id="mode-group" role="group" aria-label="Visual mode"></div>
+      <select id="palette-select" class="select" aria-label="Color palette"></select>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
